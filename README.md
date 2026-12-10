@@ -1,4 +1,4 @@
-# SWOT-PIXC-WSE-Yellow-River
+# PIXC-WSE
 
 Core processing code accompanying the paper:
 
