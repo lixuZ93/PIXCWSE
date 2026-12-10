@@ -1,4 +1,4 @@
-# PIXC-WSE
+# PIXCWSE
 
 Core processing code accompanying the paper:
 
